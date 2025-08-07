@@ -1,0 +1,12 @@
+{
+  "player1": {
+    "suits": "invalid"
+  },
+  "player2": [
+    { "suits": "diamond", "number": 3 },
+    { "suits": "spade", "number": 3 },
+    { "suits": "heart", "number": 3 },
+    { "suits": "heart", "number": 12 },
+    { "suits": "club", "number": 11 }
+  ]
+}
